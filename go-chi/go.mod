@@ -3,7 +3,7 @@ module github.com/openfeature/fun-with-flags-demo/go-chi
 go 1.25.0
 
 require (
-	github.com/go-chi/chi/v5 v5.2.5
+	github.com/go-chi/chi/v5 v5.5.0
 	github.com/open-feature/go-sdk v1.17.2
 	github.com/open-feature/go-sdk-contrib/providers/flagd v0.5.0
 	github.com/testcontainers/testcontainers-go v0.42.0
